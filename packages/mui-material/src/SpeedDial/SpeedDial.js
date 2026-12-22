@@ -430,7 +430,7 @@ const SpeedDial = React.forwardRef(function SpeedDial(inProps, ref) {
     ref,
     className: clsx(classes.root, className),
     additionalProps: {
-      role: 'none',
+      role: 'presentation',
       id: idProp,
     },
     getSlotProps: (handlers) => ({
