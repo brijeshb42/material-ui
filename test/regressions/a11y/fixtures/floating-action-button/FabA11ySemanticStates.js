@@ -12,7 +12,7 @@ const CustomDivButton = React.forwardRef(function CustomDivButton(props, ref) {
 
 export default function FabA11ySemanticStates() {
   return (
-    <Stack direction="row" spacing={2} sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
+    <Stack direction="row" spacing={2} useFlexGap sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
       <Fab color="primary" aria-label="Add item">
         <AddIcon />
       </Fab>
