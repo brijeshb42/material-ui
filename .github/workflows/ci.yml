@@ -123,4 +123,4 @@ jobs:
         env:
           IS_PUBLISH_TEST: 'true'
         # #npm-tag-reference
-        run: pnpm code-infra publish --ci --dry-run --tag next
+        run: pnpm code-infra publish --ci --dry-run --tag latest
